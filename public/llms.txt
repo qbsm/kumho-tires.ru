@@ -105,7 +105,8 @@ kumho-tires.ru — сайт официального дистрибьютора 
     хранение комплекта между сезонами /articles/tire-storage,
     сроки перехода на зимние шины /articles/winter-switch,
     смена типоразмера и что значит XL /articles/tire-size-change,
-    направленные и асимметричные шины /articles/tire-direction,
+    направленные шины и надпись Rotation /articles/tire-direction,
+    надписи Outside и Inside на асимметричной шине /articles/outside-inside,
     шины для электромобиля /articles/ev-tires,
     корейские производители шин и Kumho или Hankook в тестах /articles/korean-tires,
     расшифровка названий моделей /articles/model-naming
