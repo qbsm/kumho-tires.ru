@@ -4025,6 +4025,136 @@
         "visible": false,
         "title": "Бесплатный шиномонтаж"
       }
+    },
+    {
+      "id": 159,
+      "name": "ШЦ Пирелли",
+      "region": "Вологодская область",
+      "city": "Вологда",
+      "location": "59.197970, 39.921240",
+      "address": "г. Вологда, ул. Козленская, д. 142",
+      "phones": [
+        {
+          "title": "8 (8172) 26-44-46",
+          "href": "88172264446"
+        }
+      ],
+      "site": {
+        "title": "shina35.ru",
+        "href": "https://shina35.ru/catalog/shiny/filter/proizvoditel-is-kumho/"
+      },
+      "guarantee": {
+        "visible": true,
+        "title": "Расширенная гарантия"
+      },
+      "bshm": {
+        "visible": true,
+        "title": "Бесплатный шиномонтаж"
+      }
+    },
+    {
+      "id": 160,
+      "name": "ШЦ Мишлен",
+      "region": "Вологодская область",
+      "city": "Вологда",
+      "location": "59.209262, 39.844082",
+      "address": "г. Вологда, ул. Ленинградская, д. 132",
+      "phones": [
+        {
+          "title": "8 (8172) 26-44-46",
+          "href": "88172264446"
+        }
+      ],
+      "site": {
+        "title": "shina35.ru",
+        "href": "https://shina35.ru/catalog/shiny/filter/proizvoditel-is-kumho/"
+      },
+      "guarantee": {
+        "visible": true,
+        "title": "Расширенная гарантия"
+      },
+      "bshm": {
+        "visible": true,
+        "title": "Бесплатный шиномонтаж"
+      }
+    },
+    {
+      "id": 161,
+      "name": "ШЦ Иванор",
+      "region": "Вологодская область",
+      "city": "Вологда",
+      "location": "59.207207, 39.866409",
+      "address": "г. Вологда, Говоровский пр., д. 4/3",
+      "phones": [
+        {
+          "title": "8 (8172) 26-44-46",
+          "href": "88172264446"
+        }
+      ],
+      "site": {
+        "title": "shina35.ru",
+        "href": "https://shina35.ru/catalog/shiny/filter/proizvoditel-is-kumho/"
+      },
+      "guarantee": {
+        "visible": true,
+        "title": "Расширенная гарантия"
+      },
+      "bshm": {
+        "visible": true,
+        "title": "Бесплатный шиномонтаж"
+      }
+    },
+    {
+      "id": 162,
+      "name": "ШЦ Бриджстоун",
+      "region": "Вологодская область",
+      "city": "Вологда",
+      "location": "59.219948, 39.944242",
+      "address": "г. Вологда, ул. Сверная, д. 25",
+      "phones": [
+        {
+          "title": "8 (8172) 26-44-46",
+          "href": "88172264446"
+        }
+      ],
+      "site": {
+        "title": "shina35.ru",
+        "href": "https://shina35.ru/catalog/shiny/filter/proizvoditel-is-kumho/"
+      },
+      "guarantee": {
+        "visible": true,
+        "title": "Расширенная гарантия"
+      },
+      "bshm": {
+        "visible": true,
+        "title": "Бесплатный шиномонтаж"
+      }
+    },
+    {
+      "id": 163,
+      "name": "ШЦ Пирелли",
+      "region": "Вологодская область",
+      "city": "Череповец",
+      "location": "59.129478, 37.960004",
+      "address": "г. Череповец, ул. Гоголя, д. 45",
+      "phones": [
+        {
+          "title": "8 (8172) 26-44-46",
+          "href": "88172264446"
+        }
+      ],
+      "site": {
+        "title": "shina35.ru",
+        "href": "https://shina35.ru/catalog/shiny/filter/proizvoditel-is-kumho/"
+      },
+      "guarantee": {
+        "visible": true,
+        "title": "Расширенная гарантия"
+      },
+      "bshm": {
+        "visible": true,
+        "title": "Бесплатный шиномонтаж"
+      }
     }
   ]
 }
